@@ -429,7 +429,8 @@ FEATURES ↓
 }
 
 .features {
-  width: 100%;
+  width: 1280px;
+  margin: auto;
 }
 
 .feature {
@@ -1464,6 +1465,7 @@ MOBILE RESPONSIVENESS ↓
     main {
         margin-bottom: 80px;
     }
+   
 }
 .features {
   width: 100%;
@@ -1505,9 +1507,56 @@ MOBILE RESPONSIVENESS ↓
         margin-top: 64px;
         text-align: center;
     }
+    .header__description {
+        width: 100%;
+        text-align: center;
+    }
+    .plans {
+        flex-direction: column;
+        align-items: center;
+    }
+    .header__img--wrapper {
+        width: 100%;
+        margin-top: 64px;
+    }
+    .quality_img--wrapper {
+        width: 100%;}
+    .values__img{
+        width: 100%;}
+     .steps__img--wrapper {
+        width: 100%;   
+    }  
+    .values__description {
+        padding: 0;
+        margin-top: 64px;
+        text-align: center;
+    }
+    .values__list {
+        margin-left: auto;
+        margin-right: auto;
+        flex-direction: column;  
+        align-items: center;
+        text-align: center;
+    }
+
 }
 
 
+ 
+    @media (max-width: 768px) {
+           .nav__links {
+        display: none;   
+    }
+     .feature {
+        width: 100%;
+}
+        
+    }
+
+
+@media (max-width: 768px;) {}
+
+    
 
 
 @media (max-width: 1024px) {
