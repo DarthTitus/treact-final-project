@@ -504,6 +504,7 @@ FEATURES ↓
   text-align: center;
 }
 
+
 /* 
 
 QUALITY WORK ↓
@@ -1404,6 +1405,11 @@ footer {
     transition: all 300ms ease;
 }
 
+.footer__social--link svg {
+    height: 16px;
+    width: 16px;
+}
+
 
 /* 
 
@@ -1493,9 +1499,16 @@ MOBILE RESPONSIVENESS ↓
   margin: 0;
 }
 
-#features .section__title {
-  text-align: center;
+@media (max-width: 768px) {
+    .quality__description, .steps__description, .values__description, .testimonials__description {
+        padding: 0;
+        margin-top: 64px;
+        text-align: center;
+    }
 }
+
+
+
 
 @media (max-width: 1024px) {
     .start__row {
